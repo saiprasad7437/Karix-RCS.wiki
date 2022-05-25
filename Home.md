@@ -84,5 +84,6 @@ Note: SMS Sender ID and Send Option (Fallback SMS) are available when the user e
    * To Cancel the campaign: click on **Cancel**.
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%20edi.png)
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/4%20media%20message%201%20ed.png)
 
 
