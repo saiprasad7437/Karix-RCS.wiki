@@ -18,3 +18,5 @@ Enter your username and password to sign in provided by Karix.
 
 **SSO Authentication:**
 SSO is Single Sign-On, we support SSO through Active Directory (AD). This will help brands/customers to log in via their domain email IDs instead of logging in with Karix credentials.
+
+_**Note:**_ Your email id must be validated with AD to access our portal
