@@ -22,3 +22,14 @@ SSO is Single Sign-On, we support SSO through Active Directory (AD). This will h
 _**Note:**_ Your email id must be validated with AD to access our portal
 
 ![starting ](https://github.com/saiprasad7437/Karix-RCS/blob/main/Picture1.png)
+
+# The lounge page
+After a successful login takes you to the LOUNGE - a one-stop-shop where you can have access to all your Karix subscribed products at one place and make a request for additional subscriptions on the same page as well. 
+On the lounge page, you see two types of applications
+* Your applications – the applications which have access.
+* Other applications – the applications to which you are not subscribed.
+  * Customers can show interest in a product by clicking the Get it Now button. One of our salespeople will contact the customer and understand about business needs.
+
+# Launch RCS GUI
+To Launch the **RCS GUI** product, click on the **Launch Now** button under the RCS GUI section as shown on the below screen.
+
