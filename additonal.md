@@ -1,7 +1,9 @@
 ## Exclusion list
 An exclusion list is used to specify which contacts are not to consider when sending your RCS campaign. This option ensures that you send a clean, targeted, and relevant Sensible campaign.
-1. Enable the **Exclusion list** option, you will see the below screen. 
+1. Enable the **Exclusion list** option, you will see the below screen.
+ 
 1. Click on the **Select Group** and select the groups from the pop-up you want to exclude. 
+
 ## Action Replies
 Action replies guide users through conversations by leveraging the native functionality of their devices. Your agent can suggest that users 
 * [Quick Replies](#Quick-Replies)
@@ -17,6 +19,8 @@ Quick Replies allow you to get message recipient input by sending buttons in a m
 1. Choose the Quick Replies from the dropdown.
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20mark.png)
 1. Click on ADD.
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
 
 You will see below screen
 
