@@ -1,8 +1,12 @@
 ## Exclusion list
 An exclusion list is used to specify which contacts are not to consider when sending your RCS campaign. This option ensures that you send a clean, targeted, and relevant Sensible campaign.
 1. Enable the **Exclusion list** option, you will see the below screen.
- 
+
+   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/Picture2.png)
+
 1. Click on the **Select Group** and select the groups from the pop-up you want to exclude. 
+
+   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/Picture3.png)
 
 ## Action Replies
 Action replies guide users through conversations by leveraging the native functionality of their devices. Your agent can suggest that users 
