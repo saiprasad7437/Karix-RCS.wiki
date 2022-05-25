@@ -34,6 +34,29 @@ On the lounge page, you see two types of applications
 To Launch the **RCS GUI** product, click on the **Launch Now** button under the RCS GUI section as shown on the below screen.
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20lounge%20page%202%20mark.png)
+You will be directed to the screen as shown below. On that screen, you will see actions based on the permissions/privileges assigned to the respective account:
 
-You will be directed to the screen as shown below. On that screen, you will see actions based on the permissions / privileges assigned to respective account:
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20home%20page%20ed.png)
+RCS campaign can allow you to send the below campaigns:
+* Text Message
+* Media Message
+* Rich Card
+* Rich Card Carousal
+# Text Message
+Text is the most basic form of communication. Text messages are ideal for conveying information that does not require visuals. you can send a simple message with some action replies. 
 
+1. Click on Browse to upload a data file that has mobile numbers.
+   * Check in the Remove Duplicate Numbers check box to exclude the duplicated contacts from the data file.
+   * Enable to remove the specific groups from the Data file.
+2. Enter the Campaign Name.
+1. Choose the type of message you want to send.
+3. Enter the Message Content in the text box.
+1. Choose Action Replies from the dropdown, and click on Add 
+1. Enable send SMS to fallback contacts if you want to send a fallback SMS for users who do not have an RCS-supported. 
+Note: SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
+1. Choose the Agent Sender ID from the drop down.
+1. Click on Save campaign or schedule campaign or send now or cancel.
+   * To save the campaign, click on Save Campaign.
+   * To schedule the campaign: Click schedule campaign.
+   * To send the campaign: Click on Send now.
+   * To Cancel the campaign: click on Cancel.
