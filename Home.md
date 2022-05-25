@@ -33,3 +33,7 @@ On the lounge page, you see two types of applications
 # Launch RCS GUI
 To Launch the **RCS GUI** product, click on the **Launch Now** button under the RCS GUI section as shown on the below screen.
 
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20lounge%20page%202%20mark.png)
+
+You will be directed to the screen as shown below. On that screen, you will see actions based on the permissions / privileges assigned to respective account:
+
