@@ -1,0 +1,2 @@
+## Exclusion list
+An exclusion list is used to specify which contacts are not to consider when sending your RCS campaign. This option ensures that you send a clean, targeted, and relevant Sensible campaign.
