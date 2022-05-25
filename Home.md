@@ -38,8 +38,8 @@ You will be directed to the screen as shown below. On that screen, you will see 
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20home%20page%20ed.png)
 RCS campaign can allow you to send the below campaigns:
-* Text Message
-* Media Message
+* [Text Message](#Text-Message)
+* [Media Message](#Media-Message)
 * Rich Card
 * Rich Card Carousal
 # Text Message
