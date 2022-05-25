@@ -54,9 +54,10 @@ Text is the most basic form of communication. Text messages are ideal for convey
 1. Choose Action Replies from the dropdown, and click on Add 
 1. Enable send SMS to fallback contacts if you want to send a fallback SMS for users who do not have an RCS-supported. 
 Note: SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
-1. Choose the Agent Sender ID from the drop down.
+1. Choose the Agent Sender ID from the drop-down.
 1. Click on Save campaign or schedule campaign or send now or cancel.
    * To save the campaign, click on Save Campaign.
    * To schedule the campaign: Click schedule campaign.
    * To send the campaign: Click on Send now.
    * To Cancel the campaign: click on Cancel.
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/2%20text%20mesage%20edi.png)
