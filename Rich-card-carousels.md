@@ -11,7 +11,7 @@ When you need to present a user with multiple options to choose between, use a r
 1. Enter the **Title**
 1. Enter the **Description**
 1. Choose the **Media size**
-1. Choose **Action Replies** from the dropdown, and click on **ADD**
+1. Choose [**Action Replies**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#action-replies) from the dropdown, and click on **ADD**
 1. You can send a fallback SMS for users who do not have an RCS-supported by enabling SMS to fallback contacts 
 1. Choose the **Agent Sender ID** from the drop-down
 1. Click on Save campaign or schedule campaign or send now or cancel
