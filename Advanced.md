@@ -37,9 +37,14 @@ Click the edit icon, Then a pop-up window will appear, where you can fill in the
 ### Dial Number
 The Dial action guides the user to dial a phone number that your agent specifies.
 1. Choose the Dial Number from dropdown
+
+   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%20mark.png)
+
 1. Click on ADD
 
 You will see below screen
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%201.png)
 
 Click the edit icon, and a pop-up window will appear, where you can fill in the details of the Dial Number.
 1. Enter the **Post Back Data**
@@ -49,3 +54,5 @@ Click the edit icon, and a pop-up window will appear, where you can fill in the 
 1. Click on **Save**
 
 >:memo:**Note:** Phone numbers need to include a leading +, the country code but should not include separators. For example, +91XXXXXXXXX
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%20pop%20up%20mark.png)
