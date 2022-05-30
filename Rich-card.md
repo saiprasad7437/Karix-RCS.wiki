@@ -1,2 +1,29 @@
 # Rich card Message
 When you need to send a chunk of related information, media, or suggestions, you should send a rich card. Rich cards allow you to send multiple units of information in a single message.
+
+1. Click on **Browse** to upload a data file that has mobile numbers.
+   * You can remove duplicated contacts from the data file by enabling the **Remove Duplicate Numbers** check box
+   * You can use the **Exclusion list** to remove the specific groups from the Data file
+1. Enter the **Campaign Name**
+1. Select the **type of message**
+1. Enter or paste the URL of **Rich card**
+1. Enter the **Title**
+1. Enter the **Description**
+1. Choose the **Card Orientation**
+1. Choose **Image Alignment**
+1. Choose the **Media size**
+1. Choose **Action Replies** from the dropdown, and click on **ADD**
+1. You can send a fallback SMS for users who do not have an RCS-supported by enabling SMS to fallback contacts 
+1. Choose the **Agent Sender ID** from the drop-down
+1. Click on Save campaign or schedule campaign or send now or cancel
+    * To save the campaign, click on **Save Campaign**
+    * To schedule the campaign: Click **schedule campaign**
+    * To send the campaign: Click on **Send now**
+    * To Cancel the campaign: click on **Cancel**
+>:memo: **Note:** 
+> - Preferable media size is Tall
+> - SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option
+
+
+![Rich Card](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/5%20rich%20card%20ed.png)
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/5%20rich%20card%201%20ed.png)
