@@ -33,7 +33,7 @@ On the lounge page, you see two types of applications
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%202.png)
 ---
 #### Other applications – the applications to which you are not subscribed.
-* You can click the Get it Now button if you want to know more about it. One of our salespeople will contact you and understand your business needs.
+You can click the Get it Now button if you want to know more about it. One of our salespeople will contact you and understand your business needs.
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%203.png)
 
 # Launch RCS GUI
