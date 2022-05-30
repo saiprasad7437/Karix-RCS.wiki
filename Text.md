@@ -8,7 +8,7 @@ Text is the most basic form of communication. Text messages are ideal for convey
 1. Choose the type of message you want to send.
 1. Enter the **Message Conten**t in the text box.
 1. Choose [**Action Replies**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#action-replies) from the dropdown, and click on Add 
-1. Enable [Send SMS to fallback contacts](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#fall-back-sms-settings) if you want to send a fallback SMS for users who do not have an RCS-supported. 
+1. Enable [**Send SMS to fallback contacts**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#fall-back-sms-settings) if you want to send a fallback SMS for users who do not have an RCS-supported. 
 1. Choose the **Agent Sender ID** from the drop-down.
 1. Click on Save campaign or schedule campaign or send now or cancel.
    * To save the campaign, click on **Save Campaign**.
