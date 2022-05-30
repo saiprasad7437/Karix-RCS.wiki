@@ -49,6 +49,6 @@ RCS campaign can allow you to send the below campaigns:
 * [Text Message](https://github.com/saiprasad7437/Karix-RCS/wiki/Text#text-message)
 * [Media Message](https://github.com/saiprasad7437/Karix-RCS/wiki/Media-message#media-message)
 * [Rich Card](https://github.com/saiprasad7437/Karix-RCS/wiki/Rich-card#rich-card-message)
-* Rich Card Carousal
+* Rich Card Carousal(https://github.com/saiprasad7437/Karix-RCS/wiki/Rich-card-carousels#rich-card-carousels)
 
 
