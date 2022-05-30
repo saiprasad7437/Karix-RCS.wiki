@@ -2,7 +2,7 @@
 A media Message is advanced to a text message. You can send either image or video message with some action replies. 
 1. Click on **Browse** to upload a data file that has mobile numbers.
    * Check in the **Remove Duplicate Numbers** check box to exclude the duplicated contacts from the data file.
-   * Enable the **Exclusion list** to remove the specific groups from the Data file.
+   * Enable the [**Exclusion list**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#exclusion-list) to remove the specific groups from the Data file.
 1. Enter the **Campaign Name**.
 1. Select type of the message you want to send.
 1. Select the **Media type**.
