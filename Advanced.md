@@ -37,10 +37,9 @@ Click the edit icon, Then a pop-up window will appear, where you can fill in the
 ### Dial Number
 The Dial action guides the user to dial a phone number that your agent specifies.
 1. Choose the Dial Number from dropdown
-
-   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%20mark.png)
-
 1. Click on ADD
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%20mark.png)
 
 You will see below screen
 
@@ -56,3 +55,22 @@ Click the edit icon, and a pop-up window will appear, where you can fill in the 
 >:memo:**Note:** Phone numbers need to include a leading +, the country code but should not include separators. For example, +91XXXXXXXXX
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/5%20dial%20number%20pop%20up%20mark.png)
+
+### Open URL
+The Open URL action opens the user's web browser to the specified URL. 
+1. Choose the Open URL from the dropdown
+1. Click on ADD
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/7%20URL%20mark%20up.png)
+
+You will see below screen
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/7%20URL%201.png)
+
+Click the edit icon, and a pop-up window will appear, where you can fill in the details of the Open URL.
+1. Enter the **Post Back Data**
+1. Enter the **Text**
+1. Enter the **URL**
+1. Click on the **Save**
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/7%20URL%20popup%20mark.png)
