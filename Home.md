@@ -30,7 +30,7 @@ On the lounge page, you see two types of applications
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%201.png)
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%202.png)
-
+---
 * Other applications – the applications to which you are not subscribed.
   * Customers can show interest in a product by clicking the Get it Now button. One of our salespeople will contact the customer and understand about business needs.
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%203.png)
@@ -54,9 +54,9 @@ Text is the most basic form of communication. Text messages are ideal for convey
 1. Click on **Browse** to upload a data file that has mobile numbers.
    * Check in the **Remove Duplicate Numbers** check box to exclude the duplicated contacts from the data file.
    * Enable [**Exclusion list**](https://github.com/saiprasad7437/Karix-RCS/wiki/additonal#exclusion-list) to remove the specific groups from the Data file.
-2. Enter the **Campaign Name**.
+1. Enter the **Campaign Name**.
 1. Choose the type of message you want to send.
-3. Enter the **Message Conten**t in the text box.
+1. Enter the **Message Conten**t in the text box.
 1. Choose Action Replies from the dropdown, and click on Add 
 1. Enable send SMS to fallback contacts if you want to send a fallback SMS for users who do not have an RCS-supported. 
 1. Choose the **Agent Sender ID** from the drop-down.
