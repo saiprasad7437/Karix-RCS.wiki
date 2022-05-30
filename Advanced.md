@@ -11,9 +11,9 @@ An exclusion list is used to specify which contacts are not to consider when sen
 # Action Replies
 Action replies guide users through conversations by leveraging the native functionality of their devices. Your agent can suggest that users 
 * [Quick Replies](#Quick-Replies)
-* Dial a Number
-* Open a URL
-* Create a calendar event
+* [Dial a Number](#Dial-Number)
+* [Open a URL](#Open-URL)
+* [Create a calendar event](#Calendar)
 
 >:memo:**Note:** You can send up to eight Action Replies in a single message
 
@@ -21,10 +21,13 @@ Action replies guide users through conversations by leveraging the native functi
 
 Quick Replies allow you to get message recipient input by sending buttons in a message. When a quick reply is tapped, the value of the button is sent in the conversation, and the Messenger Platform sends a message event to your webhook.
 1. Choose the **Quick Replies** from the dropdown.
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20mark.png)
 1. Click on **ADD**.
 
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20markkk.png)
+
 You will see below screen
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies.png)
 
 Click the edit icon, Then a pop-up window will appear, where you can fill in the details of the Quick Reply.
 
