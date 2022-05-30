@@ -19,7 +19,7 @@ Enter your username and password to sign in provided by Karix.
 **SSO Authentication:**
 SSO is Single Sign-On, we support SSO through Active Directory (AD). This will help you log in via your domain email IDs instead of logging in with Karix credentials.
 
-> _**Note:**_ Your email id must be validated with AD to access our portal
+>:memo:**Note:** Your email id must be validated with AD to access our portal
 
 ![starting ](https://github.com/saiprasad7437/Karix-RCS/blob/main/Picture1.png)
 
@@ -37,6 +37,7 @@ To Launch the **RCS GUI** product, click on the **Launch Now** button under the 
 You will be directed to the screen as shown below. On that screen, you will see actions based on the permissions/privileges assigned to the respective account:
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20home%20page%20ed.png)
+
 RCS campaign can allow you to send the below campaigns:
 * [Text Message](#Text-Message)
 * [Media Message](#Media-Message)
@@ -59,10 +60,10 @@ Text is the most basic form of communication. Text messages are ideal for convey
    * To schedule the campaign: Click **schedule campaign**.
    * To send the campaign: Click on **Send now**.
    * To Cancel the campaign: click on **Cancel**.
-> Note: SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
+>:memo: **Note**: SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%20edi.png)
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%202.png)
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%202%20ed.png)
 
 # Media Message
 A media Message is advanced to a text message. You can send either image or video message with some action replies. 
@@ -78,13 +79,13 @@ A media Message is advanced to a text message. You can send either image or vide
 1. Enable send SMS to fallback contacts if you want to send a fallback SMS for users who do not have an RCS-supported. 
 1. Choose the **Agent Sender ID** from the drop-down.
 1. Click on Save campaign or schedule campaign or send now or cancel.
-   * To save the campaign, click on **Save Campaign**.
-   * To schedule the campaign: Click **schedule campaign**.
-   * To send the campaign: Click on **Send now**.
-   * To Cancel the campaign: click on **Cancel**.
-> Note: SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
+    * To save the campaign, click on **Save Campaign**.
+    * To schedule the campaign: Click **schedule campaign**.
+    * To send the campaign: Click on **Send now**.
+    * To Cancel the campaign: click on **Cancel**.
+>:memo: **Note:** SMS Sender ID and Send Option (Fallback SMS) are available when the user enables Send SMS to fallback contacts option.
 
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%20edi.png)
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/4%20media%20message%201%20ed.png)
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/4%20media%20message%20ed.png)
+![media](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/4%20media%20message%201%20ed.png)
 
 
