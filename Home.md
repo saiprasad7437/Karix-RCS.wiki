@@ -26,13 +26,14 @@ SSO is Single Sign-On, we support SSO through Active Directory (AD). This will h
 # The lounge page
 After successful login, it takes you to the LOUNGE - a one-stop-shop where you can have access to all your Karix subscribed products at one place and make a request for additional subscriptions on the same page as well. 
 On the lounge page, you see two types of applications
-* Your applications – the applications which have subscribed.
+
+#### Your applications – the applications which have subscribed.
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%201.png)
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%202.png)
 ---
-* Other applications – the applications to which you are not subscribed.
-  * Customers can show interest in a product by clicking the Get it Now button. One of our salespeople will contact the customer and understand about business needs.
+#### Other applications – the applications to which you are not subscribed.
+* You can click the Get it Now button if you want to know more about it. One of our salespeople will contact you and understand your business needs.
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%203.png)
 
 # Launch RCS GUI
