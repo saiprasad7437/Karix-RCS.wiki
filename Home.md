@@ -55,7 +55,7 @@ Text is the most basic form of communication. Text messages are ideal for convey
 
 1. Click on **Browse** to upload a data file that has mobile numbers.
    * Check in the **Remove Duplicate Numbers** check box to exclude the duplicated contacts from the data file.
-   * Enable [**Exclusion list**](https://github.com/saiprasad7437/Karix-RCS/wiki/additonal#exclusion-list) to remove the specific groups from the Data file.
+   * Enable [**Exclusion list**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advansed#exclusion-list) to remove the specific groups from the Data file.
 1. Enter the **Campaign Name**.
 1. Choose the type of message you want to send.
 1. Enter the **Message Conten**t in the text box.
