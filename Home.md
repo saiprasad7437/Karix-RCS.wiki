@@ -38,10 +38,12 @@ On the lounge page, you see two types of applications
 # Launch RCS GUI
 To Launch the **RCS GUI** product, click on the **Launch Now** button under the RCS GUI section as shown below.
 
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20lounge%20page%202%20mark.png)
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%202%20mark.png)
+
 You will be directed to the screen as shown below. On that screen, you will see actions based on the permissions/privileges assigned to the respective account:
 
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/1%20home%20page%20ed.png)
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/2%20home%20page%20mark%202.png)
 
 RCS campaign can allow you to send the below campaigns:
 * [Text Message](#Text-Message)
