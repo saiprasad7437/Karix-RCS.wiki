@@ -9,7 +9,7 @@ A media Message is advanced to a text message. You can send either image or vide
 1. Enter or paste the **URL** of the media (image or video)
    * Click on the **PREVIEW** to show the preview of the media
 1. Choose [Action Replies](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#action-replies) from the dropdown, and click on Add 
-1. Enable send [**SMS to fallback contacts**](https://github.com/saiprasad7437/Karix-RCS/wiki/Advanced#fall-back-sms-settings) if you want to send a fallback SMS for users who do not have an RCS-supported. 
+1. Enable send [**SMS to fallback contacts**](https://github.com/saiprasad7437/Karix-RCS/wiki/Fall-back#fall-back-sms-settings) if you want to send a fallback SMS for users who do not have an RCS-supported. 
 1. Choose the **Agent Sender ID** from the drop-down.
 1. Click on Save campaign or schedule campaign or send now or cancel.
     * To save the campaign, click on **Save Campaign**.
