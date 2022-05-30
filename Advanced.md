@@ -24,7 +24,7 @@ Quick Replies allow you to get message recipient input by sending buttons in a m
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20mark.png)
 1. Click on ADD.
 
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
+  ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
 
 You will see below screen
 
