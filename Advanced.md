@@ -1,4 +1,4 @@
-## Exclusion list
+# Exclusion list
 An exclusion list is used to specify which contacts are not to consider when sending your RCS campaign. This option ensures that you send a clean, targeted, and relevant Sensible campaign.
 1. Enable the **Exclusion list** option, you will see the below screen.
 
@@ -15,21 +15,37 @@ Action replies guide users through conversations by leveraging the native functi
 * Open a URL
 * Create a calendar event
 
-_**Note:**_ _user can send up to eight Action Replies in a single message._
+>:memo:**Note:** You can send up to eight Action Replies in a single message
 
-## Quick Replies
+### Quick Replies
 
 Quick Replies allow you to get message recipient input by sending buttons in a message. When a quick reply is tapped, the value of the button is sent in the conversation, and the Messenger Platform sends a message event to your webhook.
-1. Choose the Quick Replies from the dropdown.
+1. Choose the **Quick Replies** from the dropdown.
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20mark.png)
-1. Click on ADD.
-
-  ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
+1. Click on **ADD**.
 
 You will see below screen
 
-Click the edit icon, and a pop-up window will appear, where you can fill in the details of the Quick Reply.
+Click the edit icon, Then a pop-up window will appear, where you can fill in the details of the Quick Reply.
 
-1. Enter the Text.
-1. Enter Post Back Data.
-1. Click on Save.
+1. Enter the **Text**.
+1. Enter **Post Back Data**.
+1. Click on **Save**.
+
+![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
+
+### Dial Number
+The Dial action guides the user to dial a phone number that your agent specifies.
+1. Choose the Dial Number from dropdown
+1. Click on ADD
+
+You will see below screen
+
+Click the edit icon, and a pop-up window will appear, where you can fill in the details of the Dial Number.
+1. Enter the **Post Back Data**
+1. Enter the **Fallback URL**
+1. Enter the **Text**
+1. Enter the **Phone Number**
+1. Click on **Save**
+
+>:memo:**Note:** Phone numbers need to include a leading +, the country code but should not include separators. For example, +91XXXXXXXXX
