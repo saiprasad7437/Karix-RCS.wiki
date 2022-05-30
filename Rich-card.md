@@ -1,0 +1,2 @@
+# Rich card Message
+When you need to send a chunk of related information, media, or suggestions, you should send a rich card. Rich cards allow you to send multiple units of information in a single message.
