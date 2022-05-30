@@ -20,38 +20,3 @@ Text is the most basic form of communication. Text messages are ideal for convey
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%20edi.png)
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-2/2%20text%20mesage%202%20ed.png)
 
-## Exclusion list
-An exclusion list is used to specify which contacts are not to consider when sending your RCS campaign. This option ensures that you send a clean, targeted, and relevant Sensible campaign.
-1. Enable the **Exclusion list** option, you will see the below screen.
-
-   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/Picture2.png)
-
-1. Click on the **Select Group** and select the groups from the pop-up you want to exclude. 
-
-   ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/Picture3.png)
-
-## Action Replies
-Action replies guide users through conversations by leveraging the native functionality of their devices. Your agent can suggest that users 
-* [Quick Replies](#Quick-Replies)
-* Dial a Number
-* Open a URL
-* Create a calendar event
-
-_**Note:**_ _user can send up to eight Action Replies in a single message._
-
-## Quick Replies
-
-Quick Replies allow you to get message recipient input by sending buttons in a message. When a quick reply is tapped, the value of the button is sent in the conversation, and the Messenger Platform sends a message event to your webhook.
-1. Choose the Quick Replies from the dropdown.
-![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20mark.png)
-1. Click on ADD.
-
-  ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/4%20quick%20replies%20pop%20up%20mark.png)
-
-You will see below screen
-
-Click the edit icon, and a pop-up window will appear, where you can fill in the details of the Quick Reply.
-
-1. Enter the Text.
-1. Enter Post Back Data.
-1. Click on Save.
