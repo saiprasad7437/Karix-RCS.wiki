@@ -1,4 +1,4 @@
-# Rich card Message
+# Rich Card 
 When you need to send a chunk of related information, media, or suggestions, you should send a rich card. Rich cards allow you to send multiple units of information in a single message.
 
 1. Click on **Browse** to upload a data file that has mobile numbers.
