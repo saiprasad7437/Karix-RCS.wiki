@@ -6,7 +6,7 @@ The purpose of this document is to guide the user about all specifications for g
 # Pre-Requisites 
 **User should:**
 * have login credential from Karix 
-* have the Google Messages app, and it must be set as the default messaging in your handset.
+* have the Google Messages app, and it must be the default messaging on your handset.
   
 # What is RCS?
 Rich Communication Services (RCS) is a communication protocol aimed at replacing SMS messages with a text-message system that is richer and can transmit in-call multimedia. Karix Mobile has partnered with Google and Reliance Jio Info COMM and is RCS ready. With RCS, enterprises can now provide a rich app experience on a messaging interface without customers needing to download your app.
@@ -19,21 +19,22 @@ Enter your username and password to sign in provided by Karix.
 **SSO Authentication:**
 SSO is Single Sign-On, we support SSO through Active Directory (AD). This will help you log in via your domain email IDs instead of logging in with Karix credentials.
 
->:memo:**Note:** Your email id must be validated with AD to access our portal
+>:memo:**Note:** Your Email ID must be validated with AD to access our portal
 
 ![starting ](https://github.com/saiprasad7437/Karix-RCS/blob/main/Picture1.png)
 
 # The lounge page
 After successful login, it takes you to the LOUNGE - a one-stop-shop where you can have access to all your Karix subscribed products at one place and make a request for additional subscriptions on the same page as well. 
-On the lounge page, you see two types of applications
 
-#### Your applications – the applications which have subscribed.
+On the lounge page, you see two types of applications.
+
+#### Your applications – applications you subscribed
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%201.png)
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%202.png)
 ---
-#### Other applications – the applications to which you are not subscribed.
-You can click the Get it Now button if you want to know more about it. One of our salespeople will contact you and understand your business needs.
+#### Other applications – applications you do not subscribe to
+If you want to know more about it, you can click on the **Get it Now button**. One of our salespeople will contact you and understand your business needs.
 
 ![](https://github.com/saiprasad7437/Karix-RCS/blob/main/images/D-1/1%20lounge%20page%203.png)
 
