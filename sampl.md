@@ -10,7 +10,7 @@
 | template_name   | Name of the template  | string   | Required | |
 | language     | Language type you are using in template | string   | Required | List of supported languages|
 | category     | Category of the template | string   | Required | Valid values: TRANSACTIONAL, MARKETING, OTP |
-| components     | Components in side template | Object   | Required | Valid values: [header](Header_component), body, footer, buttons. |
+| components     | Components in side template | Object   | Required | Valid values: [header](Headercomponent), body, footer, buttons. |
 | {webhook}     | Components in side template | Object   | Required |  |
 | {webhook}/url     | URL of the webhook | String   | Required |  |
 
